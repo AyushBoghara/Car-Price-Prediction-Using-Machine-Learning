@@ -255,10 +255,6 @@ The notebook prints these metrics during evaluation. Add the actual measured sco
 - Create a web interface or REST API for easier use.
 - Document the dataset source and its usage license.
 
-## License
-
-No license terms were provided with the project materials. If you plan to publish or redistribute this repository, add an appropriate `LICENSE` file and check the usage terms for each dataset. Retain required attribution to the original author and dataset providers.
-
 ---
 
 **Built with Python, Pandas, Scikit-learn, and XGBoost.**
